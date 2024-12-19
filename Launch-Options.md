@@ -95,7 +95,7 @@ Opens the specified chat.
 
 - Opens Alpaca
 - Works whilst Alpaca is open
-- Used by Gnome search
+- [Used by Gnome search](https://github.com/Jeffser/Alpaca/wiki/Gnome-Search-Integration#chat-selection)
 
 ```BASH
 $ alpaca --select-chat "Hatsune Miku"
@@ -108,7 +108,7 @@ Opens ephemeral window to ask a quick question, doesn't save results automatical
 - Doesn't open Alpaca
 - Opens quick ask ephemeral window
 - Works whilst Alpaca is open
-- Used by Gnome search
+- [Used by Gnome search](https://github.com/Jeffser/Alpaca/wiki/Gnome-Search-Integration#quick-ask)
 
 ```BASH
 $ alpaca --ask "Hi, what can you do?"
