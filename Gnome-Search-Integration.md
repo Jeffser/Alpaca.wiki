@@ -1,5 +1,8 @@
 Alpaca includes a Gnome search provider since version [2.8.0](https://github.com/Jeffser/Alpaca/releases/tag/2.8.0), this makes possible to interact with Alpaca faster even when it isn't open.
 
+> [!NOTE]
+> This only applies for users running Gnome as their desktop environment
+
 > [!IMPORTANT]
 > Alpaca's gnome search provider isn't available yet for the Snap package
 
