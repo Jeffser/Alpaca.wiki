@@ -2,7 +2,7 @@ Alpaca provides the option to attach a wide variety of files and content to user
 
 # Limitations
 
-When adding attachments other than images they are converted to text, adding to many text to a message might confuse the model, to solve this use big models (if possible on your device) or separate your content in different messages to make it easier for the model to understand your prompt.
+When adding attachments other than images they are converted to text, adding too many text to a message might confuse the model, to solve this use big models (if possible on your device) or separate your content in different messages to make it easier for the model to understand your prompt.
 
 # Types
 
