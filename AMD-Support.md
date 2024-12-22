@@ -1,27 +1,43 @@
 # How Ollama interfaces with AMD GPUs
 
-Ollama uses ROCm libraries directly to interact with AMD GPUs, because of the way it is implemented the Alpaca Flatpak can't interact directly with ROCm, that's why an extension was created.
+ROCm is a library used to interact with AMD GPUs, mainly used in machine learning and large language models, this library is required for Ollama to be GPU accelerated with AMD.
 
 # Installation
 
-## System Package
-
-If you are using an unofficial system package Ollama will work by itself, you might need a different Ollama package to use ROCm in different distros like [Arch Linux](https://archlinux.org/packages/extra/x86_64/ollama-rocm/)
-
 ## Flatpak
 
-### Graphically
-
-In your [software store](https://jeffser.com/sl?id=alpaca) you should be able to directly install the extension, if it's not listed there you should try installing it from the terminal
-
-### Terminal
+Flatpak doesn't provide the ROCm libraries by default, this is why a ROCm extension was created specifically for Alpaca, to install it look for the extension in your software store inside Alpaca's page or use one of these commands:
 
 ```BASH
 # System installation
-flatpak install flathub com.jeffser.Alpaca.Plugins.AMD
+flatpak install com.jeffser.Alpaca.Plugins.AMD
+
+# User installation
+flatpak install --user com.jeffser.Alpaca.Plugins.AMD
 ```
 
+If you are unsure of how you installed Alpaca (system / user) you can use the following command to check that:
+
 ```BASH
-# User installation
-flatpak install --user flathub com.jeffser.Alpaca.Plugins.AMD
+flatpak list --columns=app,installation | grep com.jeffser.Alpaca
 ```
+
+## Snap
+
+Snap support for ROCm should work without any problems by default, if that's not the case please open an issue.
+
+## Arch Linux AUR Package (Not Official)
+
+When installing Alpaca in Arch, Ollama can be installed like any other package, Arch provides multiple versions of Ollama inside the AUR:
+
+- [ollama](https://archlinux.org/packages/?q=ollama)
+- [ollama-rocm-git](https://aur.archlinux.org/packages/ollama-rocm-git)
+- [ollama-git](https://aur.archlinux.org/packages/ollama-git)
+- [ollama-nogpu-git](https://aur.archlinux.org/packages/ollama-nogpu-git)
+- [ollama-cuda-git](https://aur.archlinux.org/packages/ollama-cuda-git)
+
+Just install the one that fits your system the best, in this case `ollama-rocm-git`.
+
+## NixPkgs (Not Official)
+
+Please read the [installation instructions](https://search.nixos.org/packages?channel=unstable&show=alpaca&from=0&size=50&sort=relevance&type=packages&query=alpaca), there you can learn how to select between `ollama-cuda` and `ollama-rocm`.
