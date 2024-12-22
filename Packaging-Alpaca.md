@@ -1,5 +1,11 @@
 Alpaca is open source and welcomes external packaging, whilst my intentions with the project is for it to be package in sandboxed universal solutions (Snap and Flatpak), I'm also willing to [publicize](https://github.com/Jeffser/Alpaca/wiki/Installation) other packaging methods.
 
+# Summary
+
+- Running Alpaca outside a sandbox might be dangerous.
+- There are required dependencies you must include for Alpaca to run.
+- You shouldn't make Ollama a requirement, Alpaca can run without a local instance.
+
 # Understanding the Importance of Sandbox
 
 When packaging Alpaca you need to be aware of the importance in sandboxing Alpaca, that mainly has to do with [how code running work](https://github.com/Jeffser/Alpaca/wiki/Dangers-of-Code-Runner#how-does-code-running-work).
