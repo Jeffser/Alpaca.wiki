@@ -1,0 +1,34 @@
+Alpaca is open source and welcomes external packaging, whilst my intentions with the project is for it to be package in sandboxed universal solutions (Snap and Flatpak), I'm also willing to [publicize](https://github.com/Jeffser/Alpaca/wiki/Installation) other packaging methods.
+
+# Understanding the Importance of Sandbox
+
+When packaging Alpaca you need to be aware of the importance in sandboxing Alpaca, that mainly has to do with [how code running work](https://github.com/Jeffser/Alpaca/wiki/Dangers-of-Code-Runner#how-does-code-running-work).
+
+# Dependencies
+
+Alpaca uses many Python libraries and other open source projects to include functionality, mainly the connection to Ollama, attachment handling, YouTube caption extraction, ETC.
+
+## Needed
+
+| Name                                                                        | Reason                                      |
+| --------------------------------------------------------------------------- | ------------------------------------------- |
+| [Requests](https://github.com/psf/requests)                                 | Communication with Ollama instance.         |
+| [Pillow](https://github.com/python-pillow/Pillow)                           | Handling images.                            |
+| [PyPDF](https://github.com/py-pdf/pypdf)                                    | Extracting text from PDF.                   |
+| [PyTube](https://github.com/pytube/pytube)                                  | Extracting metadata from YouTube videos.    |
+| [YouTube-Transcript-API](https://github.com/jdepoix/youtube-transcript-api) | Extracting transcripts from YouTube videos. |
+| [HTML2Text](https://github.com/Alir3z4/html2text/)                          | Extracting text from webpages.              |
+| [PyDBus](https://github.com/LEW21/pydbus)                                   | Publishing Alpaca to DBus.                  |
+| [ODFPy](https://github.com/eea/odfpy)                                       | Extracting text from ODT files.             |
+| [VTE](https://gitlab.gnome.org/GNOME/vte)                                   | Internal terminal for running scripts.      |
+
+## Optional
+
+| Name                                           | Reason                                                                  |
+| ---------------------------------------------- | ----------------------------------------------------------------------- |
+| [NumaCtl](https://github.com/numactl/numactl/) | Includes LibNuma, needed inside the Flatpak to provide ROCm support.    |
+| [Ollama](https://github.com/ollama/ollama)     | Please read the next section to know why Ollama should not be included. |
+
+# Ollama Involvement
+
+Alpaca has been made in a way that makes it work with or without an included Ollama instance, this is important because many people might want to run Alpaca with existing Ollama instances in external servers or containers.
