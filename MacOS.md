@@ -1,10 +1,16 @@
 Experimental support for MacOS was added in [version 3.0.0](https://github.com/Jeffser/Alpaca/releases/tag/3.0.0). Please note this version has some errors and might not work as expected.
 
+# Known Issues
+
+- It sometimes doesn't launch
+- Random crashes
+- Font is way too small
+
 # Installation
 
-1. Download the MacOS executable from the [releases page](https://github.com/Jeffser/Alpaca/releases) under `assets`.
-2. Open Finder and drag the file into the apps folder.
-3. Alpaca should now be available to use directly from the app gallery.
+1. Download the MacOS DMG from the [releases page](https://github.com/Jeffser/Alpaca/releases) under `assets`.
+2. Mount the DMG file by opening it.
+3. Drag the `Alpaca.app` file to your apps folder.
 
 # Installing Ollama
 
