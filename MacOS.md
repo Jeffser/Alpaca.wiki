@@ -1,5 +1,8 @@
 Experimental support for MacOS was added in [version 3.0.0](https://github.com/Jeffser/Alpaca/releases/tag/3.0.0). Please note this version has some errors and might not work as expected.
 
+>[!IMPORTANT]
+>If Alpaca refuses to open try the following command in a terminal `open /Applications/Alpaca.app`
+
 # Known Issues
 
 - It sometimes doesn't launch
