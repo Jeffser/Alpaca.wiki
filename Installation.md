@@ -26,6 +26,10 @@ sudo snap install ./{package name} --dangerous
 
 The `--dangerous` option is used because the package is not associated with the Snap Store, Alpaca's Snap sandbox is still present.
 
+## MacOS (Experimental)
+
+Please read [this page](https://github.com/Jeffser/Alpaca/wiki/MacOS), it's dedicated to the MacOS version of Alpaca.
+
 # Unofficial
 
 This packages are not maintain by [me](https://github.com/Jeffser), of course, Alpaca is open source and welcomes repackaging when possible but I'm not responsible for the integrity of the packages.
