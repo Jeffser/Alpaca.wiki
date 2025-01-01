@@ -45,6 +45,9 @@ In a more serious note, AI is a scary concept, both in how it's trained and how 
 
 ## Why am I Against Image Generation?
 
+> [!IMPORTANT]
+> To be clear, I have nothing against the individual people using this technology, just the concept itself.
+
 So the guy that's making an AI tool for generating text draws the line at image generation? Wouldn't that make him a hypocrite?
 
 Yeah lol.
