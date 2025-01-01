@@ -1,0 +1,27 @@
+In the spirit of keeping Alpaca's development as transparent as possible I want to detail the scope of Alpaca, this list will change in the future.
+
+# Future Features
+
+- [ ] Latex Rendering
+- [X] Categorization of Models ([#420](https://github.com/Jeffser/Alpaca/issues/420))
+- [X] SQLite3 Transition ([#422](https://github.com/Jeffser/Alpaca/issues/422))
+- [ ] Fully Featured Model Creator
+- [ ] Make and Attach Screenshots
+- [ ] Complete Wiki
+- [X] Separate Flatpak and Snap packages with and without Ollama (Available Since [3.0.0](https://github.com/Jeffser/Alpaca/releases/tag/3.0.0))
+- [ ] Download Code Blocks as Files
+- [ ] Better Accessibility Support (Mostly Narrator)
+
+# Worth Looking Into
+
+- [X] MacOS Support (Currently Experimental)
+- [ ] Better Website
+- [ ] Streamline Translations
+- [ ] Plasma Search Plugin
+- [ ] Attach Photos directly from Camera
+- [ ] Export Chats as PDF
+- [ ] API Integration (ChatGPT, Gemini)
+
+# Not a Priority
+
+- [ ] Windows Support
