@@ -6,7 +6,7 @@ In the spirit of keeping Alpaca's development as transparent as possible I want 
 - [X] Categorization of Models ([#420](https://github.com/Jeffser/Alpaca/issues/420))
 - [X] SQLite3 Transition ([#422](https://github.com/Jeffser/Alpaca/issues/422))
 - [ ] Fully Featured Model Creator
-- [ ] Make and Attach Screenshots
+- [X] Make and Attach Screenshots ([9ef00d6](https://github.com/Jeffser/Alpaca/commit/9ef00d64d3a51c64b9f0331ef98b8acdf05f5eb6))
 - [ ] Complete Wiki
 - [X] Separate Flatpak and Snap packages with and without Ollama (Available Since [3.0.0](https://github.com/Jeffser/Alpaca/releases/tag/3.0.0))
 - [ ] Download Code Blocks as Files
