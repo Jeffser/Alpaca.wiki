@@ -2,7 +2,7 @@ In the spirit of keeping Alpaca's development as transparent as possible I want 
 
 # Future Features
 
-- [ ] Latex Rendering
+- [X] Latex Rendering ([#272](https://github.com/Jeffser/Alpaca/issues/272))
 - [X] Categorization of Models ([#420](https://github.com/Jeffser/Alpaca/issues/420))
 - [X] SQLite3 Transition ([#422](https://github.com/Jeffser/Alpaca/issues/422))
 - [ ] Fully Featured Model Creator
@@ -14,8 +14,8 @@ In the spirit of keeping Alpaca's development as transparent as possible I want 
 
 # Worth Looking Into
 
-- [X] MacOS Support (Currently Experimental)
-- [ ] Better Website
+- [X] MacOS Support ([Currently Experimental](https://github.com/Jeffser/Alpaca/wiki/MacOS))
+- [X] Better Website ([Alpaca](https://jeffser.com/alpaca/))
 - [ ] Streamline Translations
 - [ ] Plasma Search Plugin
 - [ ] Attach Photos directly from Camera
