@@ -21,6 +21,7 @@ In the spirit of keeping Alpaca's development as transparent as possible I want 
 - [ ] Attach Photos directly from Camera
 - [ ] Export Chats as PDF
 - [ ] API Integration (ChatGPT, Gemini)
+- [ ] Text to Speech Integration
 
 # Not a Priority
 
