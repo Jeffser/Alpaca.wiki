@@ -70,7 +70,6 @@ You can also attach web images by copying and pasting them into the message text
 - .jpeg
 - .jpg
 - .webp
-- .gif
 
 ## PDF
 
