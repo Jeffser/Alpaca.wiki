@@ -89,6 +89,10 @@ You can set the `Max Tokens` per instance, this limits how long the generated me
 * Together AI
 * Venice AI
 
+### Google Gemini System Message Limitation
+
+This type of instance isn't compatible with system messages, any system messages in a chat are converted internally to user messages when generating a new message.
+
 ## Other Types of Instances
 
 You can use the option `OpenAI Compatible Instance` to add other instances like `llama.cpp`, Alpaca doesn't guarantee this type of instance to work, they get treated essentially the same as `OpenAI ChatGPT` with the option to change the URL.
