@@ -29,6 +29,7 @@ Alpaca uses many Python libraries and other open source projects to include func
 | [PyICU](https://gitlab.pyicu.org/main/pyicu)                                | Translating language names for models.      |
 | [Matplotlib](https://github.com/matplotlib/matplotlib)                      | Rendering LaTeX equations.                  |
 | [LibSpelling](https://gitlab.gnome.org/GNOME/libspelling)                   | Spellchecker.                               |
+| [OpenAI](https://pypi.org/project/openai/)                                  | Handling instance connection                |
 
 ## Optional
 
