@@ -1,3 +1,7 @@
+# AMD Support is Currently NOT WORKING ⚠️⚠️
+
+Please read [this discussion](https://github.com/Jeffser/Alpaca/discussions/582).
+
 # How Ollama interfaces with AMD GPUs
 
 ROCm is a library used to interact with AMD GPUs, mainly used in machine learning and large language models, this library is required for Ollama to be GPU accelerated with AMD.
