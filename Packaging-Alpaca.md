@@ -34,3 +34,5 @@ Alpaca uses many Python libraries and other open source projects to include func
 # Ollama Involvement
 
 Alpaca has been made in a way that makes it work with or without an included Ollama instance, this is important because many people might want to run Alpaca with existing Ollama instances in external servers or containers.
+
+So, Ollama **should not** be included in any repackaging of Alpaca.
