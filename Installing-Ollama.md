@@ -30,3 +30,25 @@ Alpaca's Snap packages are distributed in the [releases page](https://github.com
 ### AMD GPU Support
 
 Alpaca doesn't support AMD GPUs on Snap because of a lack of testing, it **should** work by itself, if not try installing ROCm on your system.
+
+# Arch Linux
+
+> [!IMPORTANT]
+> Alpaca doesn't support Arch Linux officially
+
+Ollama is installed in Arch Linux the same way as any other package, the base `ollama` package is available in the stable repo, whilst there are other alternatives available in the AUR.
+
+- [ollama](https://archlinux.org/packages/?q=ollama)
+- [ollama-rocm-git](https://aur.archlinux.org/packages/ollama-rocm-git)
+- [ollama-git](https://aur.archlinux.org/packages/ollama-git)
+- [ollama-nogpu-git](https://aur.archlinux.org/packages/ollama-nogpu-git)
+- [ollama-cuda-git](https://aur.archlinux.org/packages/ollama-cuda-git)
+
+# NixPkgs
+
+> [!IMPORTANT]
+> Alpaca doesn't support Nix officially
+>
+> The Nix package is maintained by [@Aleksanaa](https://github.com/Aleksanaa), any issues with the package should be reported at [NixPkgs issues](https://github.com/NixOS/nixpkgs/issues/new/choose)
+
+Please read the [installation instructions](https://search.nixos.org/packages?channel=unstable&show=alpaca&from=0&size=50&sort=relevance&type=packages&query=alpaca), there you can learn how to select between `ollama-cuda` and `ollama-rocm`.
