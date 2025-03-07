@@ -14,6 +14,10 @@ If you prefer to use a terminal to install Flatpak applications, you can use the
 flatpak install flathub com.jeffser.Alpaca
 ```
 
+### Ollama Installation
+
+Follow the instructions in [this wiki page](https://github.com/Jeffser/Alpaca/wiki/Installing-Ollama#flatpak).
+
 ## Snap
 
 Alpaca is not currently distributed in the Snap Store but a Snap package is distributed.
