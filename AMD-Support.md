@@ -1,6 +1,7 @@
 # AMD Support is Currently NOT WORKING ⚠️⚠️
 
-Please read [this discussion](https://github.com/Jeffser/Alpaca/discussions/582).
+- Uninstall the extension
+- Please read [this discussion](https://github.com/Jeffser/Alpaca/discussions/582).
 
 # How Ollama interfaces with AMD GPUs
 
@@ -10,21 +11,7 @@ ROCm is a library used to interact with AMD GPUs, mainly used in machine learnin
 
 ## Flatpak
 
-Flatpak doesn't provide the ROCm libraries by default, this is why a ROCm extension was created specifically for Alpaca, to install it look for the extension in your software store inside Alpaca's page or use one of these commands:
-
-```BASH
-# System installation
-flatpak install com.jeffser.Alpaca.Plugins.AMD
-
-# User installation
-flatpak install --user com.jeffser.Alpaca.Plugins.AMD
-```
-
-If you are unsure of how you installed Alpaca (system / user) you can use the following command to check that:
-
-```BASH
-flatpak list --columns=app,installation | grep com.jeffser.Alpaca
-```
+(NOT WORKING)
 
 ## Snap
 
