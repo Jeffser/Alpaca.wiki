@@ -1,6 +1,12 @@
 # Official
 
-## Flathub
+## Flatpak
+
+### Package
+
+Every time a new version is published they become available on the [releases page](https://github.com/Jeffser/Alpaca/releases) of the repository.
+
+### Flathub
 
 You can find the latest stable version of Alpaca on [Flathub](https://flathub.org/apps/com.jeffser.Alpaca).
 
@@ -14,7 +20,7 @@ If you prefer to use a terminal to install Flatpak applications, you can use the
 flatpak install flathub com.jeffser.Alpaca
 ```
 
-### Ollama Installation
+#### Ollama Installation
 
 Follow the instructions in [this wiki page](https://github.com/Jeffser/Alpaca/wiki/Installing-Ollama#flatpak).
 
@@ -30,9 +36,11 @@ sudo snap install ./{package name} --dangerous
 
 The `--dangerous` option is used because the package is not associated with the Snap Store, Alpaca's Snap sandbox is still present.
 
-## MacOS (Experimental)
+## MacOS
 
-Please read [this page](https://github.com/Jeffser/Alpaca/wiki/MacOS), it's dedicated to the MacOS version of Alpaca.
+1. Download the MacOS DMG from the [releases page](https://github.com/Jeffser/Alpaca/releases) under `assets`.
+2. Mount the DMG file by opening it.
+3. Drag the `Alpaca.app` file to your apps folder.
 
 # Unofficial
 
