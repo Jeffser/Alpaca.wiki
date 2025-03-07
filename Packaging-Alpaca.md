@@ -31,13 +31,6 @@ Alpaca uses many Python libraries and other open source projects to include func
 | [LibSpelling](https://gitlab.gnome.org/GNOME/libspelling)                   | Spellchecker.                               |
 | [OpenAI](https://pypi.org/project/openai/)                                  | Handling instance connection                |
 
-## Optional
-
-| Name                                           | Reason                                                                  |
-| ---------------------------------------------- | ----------------------------------------------------------------------- |
-| [NumaCtl](https://github.com/numactl/numactl/) | Includes LibNuma, needed inside the Flatpak to provide ROCm support.    |
-| [Ollama](https://github.com/ollama/ollama)     | Please read the next section to know why Ollama should not be included. |
-
 # Ollama Involvement
 
 Alpaca has been made in a way that makes it work with or without an included Ollama instance, this is important because many people might want to run Alpaca with existing Ollama instances in external servers or containers.
