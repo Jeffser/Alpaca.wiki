@@ -31,6 +31,10 @@ Alpaca's Snap packages are distributed in the [releases page](https://github.com
 
 Alpaca doesn't support AMD GPUs on Snap because of a lack of testing, it **should** work by itself, if not try installing ROCm on your system.
 
+# MacOS
+
+Alpaca includes Ollama in MacOS by default.
+
 # Arch Linux
 
 > [!IMPORTANT]
