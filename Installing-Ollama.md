@@ -8,7 +8,7 @@ Go to Alpaca's store page in your system's app store and look for the extension 
 
 You can also install the extension with this command:
 
-```
+```BASH
 # Check which installation type you have
 flatpak list --columns=app,installation | grep Alpaca
 
