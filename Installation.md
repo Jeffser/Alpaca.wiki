@@ -1,12 +1,6 @@
 # Official
 
-## Flatpak
-
-### Package
-
-Every time a new version is published they become available on the [releases page](https://github.com/Jeffser/Alpaca/releases) of the repository.
-
-### Flathub
+## Flatpak (Flathub)
 
 You can find the latest stable version of Alpaca on [Flathub](https://flathub.org/apps/com.jeffser.Alpaca).
 
@@ -20,9 +14,13 @@ If you prefer to use a terminal to install Flatpak applications, you can use the
 flatpak install flathub com.jeffser.Alpaca
 ```
 
-#### Ollama Installation
+### Ollama Installation
 
 Follow the instructions in [this wiki page](https://github.com/Jeffser/Alpaca/wiki/Installing-Ollama#flatpak).
+
+## Flatpak (Package)
+
+Every time a new version is published they become available on the [releases page](https://github.com/Jeffser/Alpaca/releases) of the repository.
 
 ## Snap
 
