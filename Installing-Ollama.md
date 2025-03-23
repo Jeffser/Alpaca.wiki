@@ -23,10 +23,6 @@ flatpak install --user com.jeffser.Alpaca.Plugins.Ollama
 
 AMD GPUs require ROCm to be used with AI tools, Alpaca also packages it as an extension, so, in addition of `com.jeffser.Alpaca.Plugins.Ollama` you will also need to install `com.jeffser.Alpaca.Plugins.AMD`, available as an Alpaca extension in your system's app store as `Alpaca AMD Support`.
 
-### AMD GPU Support
-
-Alpaca doesn't support AMD GPUs on Snap because of a lack of testing, it **should** work by itself, if not try installing ROCm on your system.
-
 # MacOS
 
 Alpaca includes Ollama in MacOS by default.
