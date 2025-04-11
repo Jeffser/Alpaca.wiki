@@ -37,9 +37,9 @@ Alpaca uses many Python libraries and other open source projects to include func
 
 ## Removed
 
-| Name  | Reason                 |
-| ----- | ---------------------- |
-| PyPDF | Replaced by MarkItDown |
+| Name  | Reason                 | Since Version |
+| ----- | ---------------------- | ------------- |
+| PyPDF | Replaced by MarkItDown | 6.0.0         |
 
 # Ollama Involvement
 
