@@ -32,6 +32,8 @@ Alpaca uses many Python libraries and other open source projects to include func
 | [MarkItDown](https://github.com/microsoft/markitdown)                       | Converting Microsoft Office and PDF Docs to Markdown |
 | [LibPortAudio](https://www.portaudio.com/)                                  | Microphone recording                                 |
 | [OpenAI Whisper](https://github.com/openai/whisper)                         | Speech Recognition                                   |
+| [Kokoro](https://github.com/hexgrad/kokoro)                                 | Text-to-Speech Models                                |
+| [SoundDevice](https://github.com/spatialaudio/python-sounddevice)           | Playing Text-to-Speech Audio                         |
 
 ## Removed
 
