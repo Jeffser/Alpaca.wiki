@@ -22,24 +22,6 @@ Follow the instructions in [this wiki page](https://github.com/Jeffser/Alpaca/wi
 
 Every time a new version is published they become available on the [releases page](https://github.com/Jeffser/Alpaca/releases) of the repository.
 
-## Snap
-
-Alpaca is not currently distributed in the Snap Store but a Snap package is distributed.
-
-First download the package from the [releases page](https://github.com/Jeffser/Alpaca/releases), then install the package using this command:
-
-```BASH
-sudo snap install ./{package name} --dangerous
-```
-
-The `--dangerous` option is used because the package is not associated with the Snap Store, Alpaca's Snap sandbox is still present.
-
-## MacOS
-
-1. Download the MacOS DMG from the [releases page](https://github.com/Jeffser/Alpaca/releases) under `assets`.
-2. Mount the DMG file by opening it.
-3. Drag the `Alpaca.app` file to your apps folder.
-
 # Unofficial
 
 This packages are not maintain by [me](https://github.com/Jeffser), of course, Alpaca is open source and welcomes repackaging when possible but I'm not responsible for the integrity of the packages.
