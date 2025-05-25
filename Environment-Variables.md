@@ -32,4 +32,4 @@ By default Alpaca hides embedding models since they don't work directly with Alp
 
 ### ALPACA_OLLAMA_ONLY
 
-Hide every instance type that isn't Ollama or Ollama (Managed)
+If this variable is set to `1`, Alpaca will hide every instance type that isn't Ollama or Ollama (Managed)
