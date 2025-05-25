@@ -29,3 +29,7 @@ If this variable is equal to `1`, Alpaca will show hidden models that only provi
 ### ALPACA_SHOW_EMBEDDING_MODELS
 
 By default Alpaca hides embedding models since they don't work directly with Alpaca. To change this behavior set this variable to `1`
+
+### ALPACA_OLLAMA_ONLY
+
+Hide every instance type that isn't Ollama or Ollama (Managed)
