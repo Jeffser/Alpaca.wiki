@@ -33,3 +33,7 @@ By default Alpaca hides embedding models since they don't work directly with Alp
 ### ALPACA_OLLAMA_ONLY
 
 If this variable is set to `1`, Alpaca will hide every instance type that isn't Ollama or Ollama (Managed)
+
+### ALPACA_USE_H24
+
+If this variable is set to `1`, Alpaca will use 24 hour time in message (ISO 8601)
