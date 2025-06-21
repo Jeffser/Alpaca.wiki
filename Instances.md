@@ -56,14 +56,6 @@ Please note that Alpaca won't be able to start, stop or modify the instance, all
 * Temperature
 * Seed
 
-### Bearer Token Compatibility
-
-When creating an Ollama instance outside of Alpaca you might add a bearer token, in the past Alpaca had full support for that but it has changed.
-
-When managing models (listing, pulling, creating, etc) Alpaca uses `requests` to connect to the API and interact with the instance, in this case the bearer token is parsed in the header and it works normally.
-
-When generating a message Alpaca parses the bearer token as the `API Key` in OpenAI.Client (library) instead of using `requests`, this means it gets handled in a different way and it might not work for your setup, if you have problems with generating messages whilst using a bearer token please open an issue detailing your setup and I'll take a look at it.
-
 ## OpenAI Compatible Instances
 
 Alpaca uses the OpenAI library to generate content, most AI providers work with this library.
