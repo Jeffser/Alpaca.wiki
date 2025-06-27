@@ -16,6 +16,8 @@ Alpaca uses many Python libraries and other open source projects to include func
 
 ## Needed
 
+### Python
+
 | Name                                                                        | Reason                                               |
 | --------------------------------------------------------------------------- | ---------------------------------------------------- |
 | [Requests](https://github.com/psf/requests)                                 | Communication with Ollama instance.                  |
@@ -24,16 +26,37 @@ Alpaca uses many Python libraries and other open source projects to include func
 | [HTML2Text](https://github.com/Alir3z4/html2text/)                          | Extracting text from webpages.                       |
 | [PyDBus](https://github.com/LEW21/pydbus)                                   | Publishing Alpaca to DBus.                           |
 | [ODFPy](https://github.com/eea/odfpy)                                       | Extracting text from ODT files.                      |
-| [VTE](https://gitlab.gnome.org/GNOME/vte)                                   | Internal terminal for running scripts.               |
 | [PyICU](https://gitlab.pyicu.org/main/pyicu)                                | Translating language names for models.               |
 | [Matplotlib](https://github.com/matplotlib/matplotlib)                      | Rendering LaTeX equations.                           |
-| [LibSpelling](https://gitlab.gnome.org/GNOME/libspelling)                   | Spellchecker.                                        |
 | [OpenAI](https://pypi.org/project/openai/)                                  | Handling instance connection                         |
 | [MarkItDown](https://github.com/microsoft/markitdown)                       | Converting Microsoft Office and PDF Docs to Markdown |
-| [LibPortAudio](https://www.portaudio.com/)                                  | Microphone recording                                 |
+| [OpenCV](https://github.com/opencv/opencv-python)                           | Camera picture attachment                            |
+| [Lxml](https://lxml.de/)                                                    | Dependency for DuckDuckGo                            |
+| [DuckDuckGo-Search](https://github.com/deedy5/duckduckgo_search)            | Web search tool                                      |
+
+### Libraries
+
+| Name                                                                        | Reason                                               |
+| --------------------------------------------------------------------------- | ---------------------------------------------------- |
+| [VTE](https://gitlab.gnome.org/GNOME/vte)                                   | Internal terminal for running scripts.               |
+| [LibSpelling](https://gitlab.gnome.org/GNOME/libspelling)                   | Spellchecker.                                        |
+
+
+## Optional
+
+### Python
+
+| Name                                                                        | Reason                                               |
+| --------------------------------------------------------------------------- | ---------------------------------------------------- |
 | [OpenAI Whisper](https://github.com/openai/whisper)                         | Speech Recognition                                   |
 | [Kokoro](https://github.com/hexgrad/kokoro)                                 | Text-to-Speech Models                                |
 | [SoundDevice](https://github.com/spatialaudio/python-sounddevice)           | Playing Text-to-Speech Audio                         |
+
+### Libraries
+
+| Name                                                                        | Reason                                               |
+| --------------------------------------------------------------------------- | ---------------------------------------------------- |
+| [LibPortAudio](https://www.portaudio.com/)                                  | Microphone recording                                 |
 
 ## Removed
 
