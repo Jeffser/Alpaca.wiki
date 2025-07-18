@@ -19,7 +19,7 @@ After you've created your app, go to it's dashboard and look for the `Client ID`
 
 ### 3. Login Into Alpaca
 
-Once you have your Client ID and Client Secret you can press the `Log Back In` button (🔄).
+Once you have your Client ID and Client Secret you can press the `Log Back In` button (🔄) in Alpaca.
 
 Spotify will open in your web browser, just login and close the tab once it's finished, Alpaca will automatically detect the login.
 
