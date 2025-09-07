@@ -29,10 +29,8 @@ Alpaca uses many Python libraries and other open source projects to include func
 | [PyICU](https://gitlab.pyicu.org/main/pyicu)                                | Translating language names for models.               |
 | [Matplotlib](https://github.com/matplotlib/matplotlib)                      | Rendering LaTeX equations.                           |
 | [OpenAI](https://pypi.org/project/openai/)                                  | Handling instance connection                         |
-| [MarkItDown](https://github.com/microsoft/markitdown)                       | Converting Microsoft Office and PDF Docs to Markdown |
+| [MarkItDown](https://github.com/microsoft/markitdown)*1                     | Converting Microsoft Office and PDF Docs to Markdown |
 | [OpenCV](https://github.com/opencv/opencv-python)                           | Camera picture attachment                            |
-| [Lxml](https://lxml.de/)                                                    | Dependency for DuckDuckGo                            |
-| [DuckDuckGo-Search](https://github.com/deedy5/duckduckgo_search)            | Web search tool                                      |
 
 ### Libraries
 
@@ -51,6 +49,7 @@ Alpaca uses many Python libraries and other open source projects to include func
 | [OpenAI Whisper](https://github.com/openai/whisper)                         | Speech Recognition                                   |
 | [Kokoro](https://github.com/hexgrad/kokoro)                                 | Text-to-Speech Models                                |
 | [SoundDevice](https://github.com/spatialaudio/python-sounddevice)           | Playing Text-to-Speech Audio                         |
+| [RemBG](https://pypi.org/project/rembg/2.0.28/)                             | Background remover activity/tool                     |
 
 ### Libraries
 
@@ -60,12 +59,18 @@ Alpaca uses many Python libraries and other open source projects to include func
 
 ## Removed
 
-| Name  | Reason                 | Since Version |
-| ----- | ---------------------- | ------------- |
-| PyPDF | Replaced by MarkItDown | 6.0.0         |
+| Name              | Reason                       | Since Version |
+| ----------------- | ---------------------------- | ------------- |
+| PyPDF             | Replaced by MarkItDown       | 6.0.0         |
+| Lxml              | Dependency for DuckDuckGo    | 8.0.0         |
+| DuckDuckGo-Search | Replaced by built-in browser | 8.0.0         |
 
 # Ollama Involvement
 
 Alpaca has been made in a way that makes it work with or without an included Ollama instance, this is important because many people might want to run Alpaca with existing Ollama instances in external servers or containers.
 
 So, Ollama **should not** be included in any repackaging of Alpaca.
+
+-----
+
+*1: Use these options `markitdown[pptx,docx,xlsx,pdf,youtube-transcription]`
